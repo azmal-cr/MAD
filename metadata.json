@@ -1,0 +1,6 @@
+{
+  "name": "EventHub",
+  "description": "Real-time event and ticket booking platform with dual organizer/user dashboards, live capacity tracking, AI match radar, and UPI payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
